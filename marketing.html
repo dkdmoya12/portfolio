@@ -60,7 +60,11 @@
   .foot a{color:var(--white);text-decoration:none;opacity:.9;font-size:14px;margin-right:18px;font-weight:600;}
   .foot a:hover{color:var(--lime);}
   .foot .copy{font-size:13px;color:rgba(255,255,255,.7);}
-  @media(max-width:640px){.bar{flex-direction:column;align-items:flex-start;}nav.menu{gap:16px;}}
+  .brandgrid{display:grid;grid-template-columns:repeat(auto-fill,minmax(140px,1fr));gap:14px;}
+  .brandtile{background:#ffffff;border-radius:14px;overflow:hidden;aspect-ratio:1;display:flex;align-items:center;justify-content:center;transition:transform .18s;}
+  .brandtile:hover{transform:translateY(-4px);}
+  .brandtile img{width:100%;height:100%;object-fit:cover;display:block;}
+  @media(max-width:640px){.bar{flex-direction:column;align-items:flex-start;}nav.menu{gap:16px;}.brandgrid{grid-template-columns:repeat(auto-fill,minmax(110px,1fr));}}
 </style>
 </head>
 <body>
@@ -84,6 +88,30 @@
 </div>
 
 <main>
+
+  <section id="brands">
+    <div class="sec-head">
+      <h2>Brands I've Supported in El Nido</h2>
+      <span class="count">Social media, photography, design &amp; marketing</span>
+    </div>
+    <div class="brandgrid">
+      <div class="brandtile"><img src="/images/brands/oppa.png" alt="OPPA"></div>
+      <div class="brandtile"><img src="/images/brands/punta-playa.png" alt="Punta Playa"></div>
+      <div class="brandtile"><img src="/images/brands/boom.png" alt="Boom"></div>
+      <div class="brandtile"><img src="/images/brands/slurp.png" alt="Slurp"></div>
+      <div class="brandtile"><img src="/images/brands/rituals-fitness.png" alt="Rituals Fitness"></div>
+      <div class="brandtile"><img src="/images/brands/rituals-spa.png" alt="Rituals Spa & Cafe Lounge"></div>
+      <div class="brandtile"><img src="/images/brands/piece-of-sky.png" alt="Piece of Sky"></div>
+      <div class="brandtile"><img src="/images/brands/tutto-passa.png" alt="Tutto Passa"></div>
+      <div class="brandtile"><img src="/images/brands/bliss-el-nido.png" alt="Bliss El Nido"></div>
+      <div class="brandtile"><img src="/images/brands/89-villas.png" alt="89 Villas El Nido"></div>
+      <div class="brandtile"><img src="/images/brands/denel-inn.png" alt="Den'el Inn El Nido"></div>
+      <div class="brandtile"><img src="/images/brands/comfort-room.png" alt="The Comfort Room Sports Bar"></div>
+      <div class="brandtile"><img src="/images/brands/himagas.png" alt="Himagas Cakes by Kate"></div>
+      <div class="brandtile"><img src="/images/brands/mangrove.png" alt="Mangrove"></div>
+      <div class="brandtile"><img src="/images/brands/spread-happiness.png" alt="Spread the Happiness"></div>
+    </div>
+  </section>
 
   <section id="hhg">
     <div class="sec-head">
@@ -244,7 +272,6 @@
       <a href="https://www.instagram.com/moyadraws/" target="_blank" rel="noopener">Instagram</a>
       <a href="mailto:arch.moya.diane@gmail.com">Email</a>
     </div>
-    <div class="copy">Diane Moya &middot; El Nido, Palawan</div>
   </div>
 </footer>
 
