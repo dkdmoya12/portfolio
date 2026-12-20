@@ -1,0 +1,47 @@
+ErrorDocument 403 /404.html
+ErrorDocument 404 /404.html
+
+DirectoryIndex page37677128.html
+
+RewriteEngine On
+
+RewriteCond %{HTTP:X-Forwarded-Proto} =http
+RewriteRule ^(.*)$ https://%{HTTP_HOST}/$1 [R=301,L]
+
+RewriteCond %{REQUEST_FILENAME} /robots.txt
+RewriteCond "%{DOCUMENT_ROOT}/robots_%{HTTP_HOST}.txt" -f
+RewriteRule ^(.*)$ robots_%{HTTP_HOST}.txt [NC,L]
+RewriteRule ^design_branding$ page37668536.html [NC]
+RewriteRule ^design_branding/$ page37668536.html [NC]
+
+RewriteRule ^dbabout-me$ page37770467.html [NC]
+RewriteRule ^dbabout-me/$ page37770467.html [NC]
+
+RewriteRule ^dbportfolio$ page37896149.html [NC]
+RewriteRule ^dbportfolio/$ page37896149.html [NC]
+
+RewriteRule ^dbmy-story$ page37921407.html [NC]
+RewriteRule ^dbmy-story/$ page37921407.html [NC]
+
+RewriteRule ^instructional-design$ page37921649.html [NC]
+RewriteRule ^instructional-design/$ page37921649.html [NC]
+
+RewriteRule ^idabout-me$ page37922000.html [NC]
+RewriteRule ^idabout-me/$ page37922000.html [NC]
+
+RewriteRule ^idmy-story$ page37973070.html [NC]
+RewriteRule ^idmy-story/$ page37973070.html [NC]
+
+RewriteRule ^footer$ page37974018.html [NC]
+RewriteRule ^footer/$ page37974018.html [NC]
+
+RewriteRule ^header$ page37992141.html [NC]
+RewriteRule ^header/$ page37992141.html [NC]
+
+RewriteRule ^idportfolio$ page38266048.html [NC]
+RewriteRule ^idportfolio/$ page38266048.html [NC]
+
+RewriteRule ^el-nido-projects$ el-nido-projects.html [NC]
+RewriteRule ^el-nido-projects/$ el-nido-projects.html [NC]
+
+
