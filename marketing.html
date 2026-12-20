@@ -34,6 +34,12 @@
   .hero .kicker{font-size:14px;letter-spacing:.3em;text-transform:uppercase;color:var(--lime);margin:0 0 6px;font-weight:600;}
   .hero h1{font-family:var(--display);font-weight:700;font-size:clamp(90px,20vw,230px);line-height:.82;margin:0 0 22px;letter-spacing:.01em;text-transform:uppercase;color:var(--white);}
   .hero p{max-width:760px;font-size:18px;color:rgba(255,255,255,.92);margin:0;}
+  .cv-actions{display:flex;gap:14px;flex-wrap:wrap;margin-top:28px;}
+  .cv-btn{display:inline-flex;align-items:center;font-weight:700;font-size:14px;letter-spacing:.05em;text-transform:uppercase;padding:13px 28px;border-radius:999px;text-decoration:none;transition:transform .15s ease,background .15s ease;}
+  .cv-btn.primary{background:var(--lime);color:var(--ink);}
+  .cv-btn.primary:hover{transform:translateY(-2px);}
+  .cv-btn.outline{background:transparent;color:var(--lime);border:1.5px solid rgba(203,251,165,.6);}
+  .cv-btn.outline:hover{background:rgba(203,251,165,.14);transform:translateY(-2px);}
 
   main{max-width:1180px;margin:0 auto;padding:10px 24px 70px;}
   section{padding:48px 0 8px;}
@@ -86,6 +92,10 @@
   <p class="kicker">Portfolio</p>
   <h1>Marketing</h1>
   <p>Branding, marketing, and digital work across El Nido, Palawan. As Head of Marketing at H Hospitality Group and through independent projects, I build brands from the ground up, run their social media, design their collateral, and bring them online.</p>
+  <div class="cv-actions">
+    <a class="cv-btn primary" href="/Diane-Moya-CV.pdf" target="_blank" rel="noopener">View CV</a>
+    <a class="cv-btn outline" href="/Diane-Moya-CV.pdf" download>Download CV</a>
+  </div>
 </div>
 
 <main>
