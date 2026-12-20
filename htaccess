@@ -41,7 +41,7 @@ RewriteRule ^header/$ page37992141.html [NC]
 RewriteRule ^idportfolio$ page38266048.html [NC]
 RewriteRule ^idportfolio/$ page38266048.html [NC]
 
-RewriteRule ^el-nido-projects$ el-nido-projects.html [NC]
-RewriteRule ^el-nido-projects/$ el-nido-projects.html [NC]
+RewriteRule ^marketing$ marketing.html [NC]
+RewriteRule ^marketing/$ marketing.html [NC]
 
 
